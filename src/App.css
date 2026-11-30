@@ -1,0 +1,294 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6fb;
+  color: #252b3b;
+}
+
+.container {
+  max-width: 1000px;
+  width: 90%;
+  margin: 40px auto;
+}
+
+.main-heading {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Expense Form */
+
+form {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  border: 1px solid #e5e7eb;
+}
+
+form h1 {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 11px;
+  border: 1px solid #d9dce5;
+  border-radius: 6px;
+  margin: 5px;
+  font-size: 14px;
+}
+
+form input, form select {
+  width: calc(50% - 14px);
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #536dfe;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #536dfe;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #4055d6;
+}
+
+/* Expense List */
+
+.container > h1:not(.main-heading) {
+  font-size: 22px;
+}
+
+.container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.container li {
+  background-color: white;
+  padding: 16px;
+  margin-bottom: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.container li button {
+  margin: 0;
+}
+
+.container li button:last-child {
+  background-color: #dc5555;
+}
+
+.container li button:last-child:hover {
+  background-color: #bd3838;
+}
+
+/* Dashboard */
+
+.container > h1:nth-of-type(2) {
+  margin-top: 25px;
+}
+
+.container > h2 {
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 17px;
+}
+
+.container > ul:last-of-type li {
+  background-color: white;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .container {
+      width: 94%;
+      margin: 20px auto;
+  }
+
+  form input, form select {
+      width: 100%;
+      margin: 5px 0;
+  }
+
+  .container li {
+      align-items: flex-start;
+      flex-direction: column;
+  }
+
+  button {
+      margin: 4px 2px;
+  }
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.expense-details h3 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+}
+
+.expense-details p {
+  margin: 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.expense-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.expense-actions strong {
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.expense-actions button:last-child {
+  background-color: #dc5555;
+}
+
+.expense-actions button:last-child:hover {
+  background-color: #bd3838;
+}
+
+
+.search-input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+}
+
+.filter-select {
+  min-width: 150px;
+  margin: 5px 5px 15px 0;
+  background-color: white;
+}
+
+.date-filter {
+  padding: 10px;
+  background-color: white;
+}
+
+.search-input,
+.filter-select,
+.date-filter {
+  font-size: 14px;
+}
+
+.search-input:focus,
+.filter-select:focus,
+.date-filter:focus {
+  border-color: #536dfe;
+}
+
+.dashboard {
+  margin-top: 35px;
+}
+
+.dashboard > h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.dashboard-card {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.dashboard-card h3 {
+  color: #777;
+  font-size: 14px;
+  font-weight: normal;
+  margin-top: 0;
+}
+
+.dashboard-card h2 {
+  font-size: 24px;
+  margin-bottom: 0;
+}
+
+.category-dashboard {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.category-dashboard h2 {
+  font-size: 18px;
+}
+
+.category-dashboard li {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+@media (max-width: 600px) {
+  .dashboard-cards {
+      grid-template-columns: 1fr;
+  }
+}
+
+.empty-message {
+  background-color: white;
+  padding: 25px;
+  text-align: center;
+  color: #777;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.delete-all-btn {
+  background-color: #dc5555;
+  margin-top: 15px;
+}
+
+.delete-all-btn:hover {
+  background-color: #bd3838;
+}
+
